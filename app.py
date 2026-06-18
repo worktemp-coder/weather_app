@@ -3,4 +3,5 @@ import requests
 def get_forecast():
     print("Fetching 5-day weather forecast...")	
 
-api_url = "old-url.com"
+API_URL = "backup-url.com"
+
